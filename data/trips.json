@@ -9523,7 +9523,7 @@
   "IsActiveTravel": true,
   "HomeAtStart": null,
   "HomeAtEnd": "Myrtle Beach, SC",
-  "Notes": "Horses Africa group trip with Katie Daman and Olivia Plath, Nov 16-24: Rocky Glen Ranch (Drummond Ranching, West Nicholson) Nov 16-20, then Victoria Falls Nov 20-24 (fastjet FN 8111 BUQ->VFA on Nov 20, included in the trip). Flying in from England via Johannesburg. Free day Nov 22 (planning to cross to the Zambia side), Chobe (Botswana) day trip Nov 23. Home Nov 24-25: South African Airways SA 41 VFA->JNB, then Delta DL 201 JNB->ATL overnight and DL 3047 ATL->MYR, home Wed Nov 25.",
+  "Notes": "Horses Africa group trip with Katie Daman and Olivia Plath, Nov 16-24: Rocky Glen Ranch (Drummond Ranching, West Nicholson) Nov 16-20, then Victoria Falls Nov 20-24 (fastjet FN 8111 BUQ->VFA on Nov 20, included in the trip). Flying in from England via Johannesburg. Free day Nov 22; went to Devil's Pool on the Zambia side during the stay, Chobe (Botswana) day trip Nov 23. Home Nov 24-25: South African Airways SA 41 VFA->JNB, then Delta DL 201 JNB->ATL overnight and DL 3047 ATL->MYR, home Wed Nov 25.",
   "Segments": [
    {
     "SegmentType": "Flight",
@@ -9666,7 +9666,7 @@
     "FlightNumber": "SA 41",
     "Source": "email",
     "Class": "Economy (Saver)",
-    "Seat": null,
+    "Seat": "21D",
     "Departure": {
      "LocationName": "Victoria Falls Airport",
      "City": "Victoria Falls",
@@ -9686,7 +9686,7 @@
     "BookedVia": "flysaa.com",
     "Price": "US$209.00",
     "PaymentMethod": "Amex ...1008",
-    "Notes": "Arrives JNB Terminal A. Checked bag included. Separate ticket from the Delta flight home; collect the bag and re-check at JNB (about 5 h)."
+    "Notes": "Arrives JNB Terminal A. Checked bag included. Separate ticket from the Delta flight home; collect the bag and re-check at JNB (about 5 h). Seat 21D assigned at online check-in Nov 24."
    },
    {
     "SegmentType": "Flight",
@@ -9695,7 +9695,7 @@
     "FlightNumber": "DL 201",
     "Source": "email",
     "Class": "Delta Main Classic (Q)",
-    "Seat": "40D",
+    "Seat": "43C",
     "Departure": {
      "LocationName": "O. R. Tambo International Airport",
      "City": "Johannesburg",
@@ -9715,7 +9715,7 @@
     "Price": "$1,606.79 (whole ticket incl. DL 3047)",
     "PaymentMethod": "Amex ...1008",
     "TicketNumber": "0062481137184",
-    "Notes": "Overnight nonstop. Delta ticket 0062481137184. 1st checked bag free (Delta Gold Amex). This ticket earns Delta Silver Medallion."
+    "Notes": "Overnight nonstop. Delta ticket 0062481137184. 1st checked bag free (Delta Gold Amex). This ticket earns Delta Silver Medallion. Seat 43C on the boarding pass (40D was picked at booking)."
    },
    {
     "SegmentType": "Flight",
@@ -9724,7 +9724,7 @@
     "FlightNumber": "DL 3047",
     "Source": "email",
     "Class": "Delta Main Classic (Q)",
-    "Seat": "24B",
+    "Seat": "21B",
     "Departure": {
      "LocationName": "Hartsfield-Jackson Atlanta International Airport",
      "City": "Atlanta",
@@ -9742,7 +9742,7 @@
      "Time": "2026-11-25T10:07:00-05:00"
     },
     "TicketNumber": "0062481137184",
-    "Notes": "Delta ticket 0062481137184. 1st checked bag free (Delta Gold Amex). Home the day before Thanksgiving."
+    "Notes": "Delta ticket 0062481137184. 1st checked bag free (Delta Gold Amex). Home the day before Thanksgiving. Exit-row seat 21B on the boarding pass (24B was picked at booking)."
    }
   ]
  },
@@ -9752,7 +9752,7 @@
   "IsActiveTravel": true,
   "HomeAtStart": "Myrtle Beach, SC",
   "HomeAtEnd": "Myrtle Beach, SC",
-  "Notes": "Short Florida trip for Sumter County Tax Collector appointments at the Wildwood office (Dec 3). Hertz rental at Orlando MCO: Chevrolet Trax (B4), confirmation L768EBCC490, pickup Dec 2 16:30, drop-off MCO Dec 4 11:00, est. $156.51 ($124.58 prepaid on Amex ...1008). Then on to Austin Dec 4-6 on Delta (HA5G5R, one ticket MCO-AUS and AUS-ATL-MYR), Enterprise Hyundai Kona at AUS Dec 4 15:30 to Dec 6 16:00 (81007916COUNT).",
+  "Notes": "Short Florida trip for Sumter County Tax Collector appointments at the Wildwood office (Dec 3). Hertz rental at Orlando MCO: Chevrolet Trax (B4), confirmation L768EBCC490, pickup Dec 2 16:30, drop-off MCO Dec 4 11:00, est. $156.51 ($124.58 prepaid on Amex ...1008). Then on to Austin Dec 4-6 on Delta (HA5G5R, one ticket MCO-AUS and AUS-ATL-MYR), two nights at The Westin Austin at The Domain (Marriott 99168118), Enterprise Hyundai Kona at AUS Dec 4 15:30 to Dec 6 16:00 (81007916COUNT).",
   "Segments": [
    {
     "SegmentType": "Flight",
@@ -9827,6 +9827,22 @@
     "Notes": "Ticket 006-7517797597. Carry-on only."
    },
    {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "99168118",
+    "DisplayName": "The Westin Austin at The Domain",
+    "City": "Austin",
+    "Province": "TX",
+    "PostalCode": "78758",
+    "CountryCode": "US",
+    "Address1": "11301 Domain Dr",
+    "Address2": null,
+    "CheckInDate": "2026-12-04",
+    "CheckOutDate": "2026-12-06",
+    "Source": "email",
+    "BookedVia": "Marriott",
+    "Notes": "Check-in 15:00, check-out 12:00. Drove up from AUS in the Enterprise rental."
+   },
+   {
     "SegmentType": "Flight",
     "BookingNumber": "HA5G5R",
     "Airline": "Delta Air Lines",
@@ -9877,6 +9893,88 @@
      "Time": "2026-12-06T22:47:00-05:00"
     },
     "Notes": "Ticket 006-7517797597. Carry-on only."
+   }
+  ]
+ },
+ {
+  "TripId": "nj-dec-2026",
+  "TripName": "New Jersey (Dec 2026)",
+  "IsActiveTravel": true,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Notes": "Family visit on the Jersey Shore, Dec 10-13. Breeze nonstop to Atlantic City and back (M2U7MY, Nicer bundle). Enterprise rental at ACY: Standard SUV (Chevrolet Equinox or similar), Capital One Travel H-2145062833COUNT, pickup Dec 10 17:30, drop-off Dec 13 18:00, $293.00 total ($31.40 travel credit, $261.60 on Venture X).",
+  "Segments": [
+   {
+    "SegmentType": "Flight",
+    "BookingNumber": "M2U7MY",
+    "Airline": "Breeze Airways",
+    "FlightNumber": "MX 1327",
+    "Source": "email",
+    "Class": "Nicer",
+    "Seat": "10C",
+    "Departure": {
+     "LocationName": "Myrtle Beach International Airport",
+     "City": "Myrtle Beach",
+     "Province": "SC",
+     "CountryCode": "US",
+     "Code": "MYR",
+     "Time": "2026-12-10T15:43:00-05:00"
+    },
+    "Arrival": {
+     "LocationName": "Atlantic City International Airport",
+     "City": "Atlantic City",
+     "Province": "NJ",
+     "CountryCode": "US",
+     "Code": "ACY",
+     "Time": "2026-12-10T17:13:00-05:00"
+    },
+    "Price": "$612.20 (round trip incl. MX 1326)",
+    "PaymentMethod": "Google Pay (Amex)",
+    "Notes": "Nonstop 1h30m. Carry-on + 1 checked bag (Nicer bundle). Breezy Rewards 2209241036."
+   },
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "73601140852493",
+    "DisplayName": "Blue Creek Inn",
+    "City": "Waretown",
+    "Province": "NJ",
+    "PostalCode": "08758",
+    "CountryCode": "US",
+    "Address1": "535 US-9",
+    "Address2": null,
+    "CheckInDate": "2026-12-10",
+    "CheckOutDate": "2026-12-13",
+    "Source": "email",
+    "Price": "$409.47 (3 nights, prepaid)",
+    "BookedVia": "Delta Stays",
+    "RoomType": "Classic Room, 1 Queen Bed",
+    "Notes": "Delta Stays itinerary, SkyMiles 9500837571 (about 1,835 miles). Paid on Delta Gold Amex ...1009. Check-in 16:00, check-out 11:00. Free cancellation until Dec 8 16:00. Drove up from ACY in the Enterprise rental."
+   },
+   {
+    "SegmentType": "Flight",
+    "BookingNumber": "M2U7MY",
+    "Airline": "Breeze Airways",
+    "FlightNumber": "MX 1326",
+    "Source": "email",
+    "Class": "Nicer",
+    "Seat": "6C",
+    "Departure": {
+     "LocationName": "Atlantic City International Airport",
+     "City": "Atlantic City",
+     "Province": "NJ",
+     "CountryCode": "US",
+     "Code": "ACY",
+     "Time": "2026-12-13T17:53:00-05:00"
+    },
+    "Arrival": {
+     "LocationName": "Myrtle Beach International Airport",
+     "City": "Myrtle Beach",
+     "Province": "SC",
+     "CountryCode": "US",
+     "Code": "MYR",
+     "Time": "2026-12-13T19:30:00-05:00"
+    },
+    "Notes": "Nonstop 1h37m. Carry-on + 1 checked bag (Nicer bundle)."
    }
   ]
  }
