@@ -7479,6 +7479,21 @@
    },
    {
     "SegmentType": "Accommodation",
+    "BookingNumber": null,
+    "DisplayName": "APA Hotel Akihabara Suehirochoekimae (Extended)",
+    "City": "Tokyo",
+    "Province": null,
+    "PostalCode": null,
+    "CountryCode": "JP",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-04-26",
+    "CheckOutDate": "2026-04-27",
+    "Source": "manual",
+    "Notes": "Extended one night directly with the hotel; confirmed by Nicholas (no booking email). Tokyo DisneySea that day, Akihabara photos at 10:47 PM, Shinkansen to Kyoto Apr 27."
+   },
+   {
+    "SegmentType": "Accommodation",
     "BookingNumber": "1719240397",
     "DisplayName": "APA Hotel Kyoto-Eki-Horikawadori",
     "City": "Kyoto",
@@ -7491,7 +7506,7 @@
     "CheckOutDate": "2026-05-01",
     "BookedVia": "Agoda",
     "Source": "email",
-    "Notes": "Booked from Apr 26 but arrived Apr 27: told the hotel his arrival was delayed; Tokyo DisneySea on Apr 26 (reservation A00565953568)."
+    "Notes": "Booked from Apr 26 but arrived Apr 27: told the hotel his arrival was delayed; Tokyo DisneySea on Apr 26 (reservation A00565953568). Slept Apr 26 at APA Hotel Akihabara Suehirochoekimae (one more night there, confirmed by Nicholas)."
    },
    {
     "SegmentType": "Train",
@@ -7814,6 +7829,21 @@
      "Code": "LHR",
      "Time": "2026-06-20T13:35:00+01:00"
     }
+   },
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": null,
+    "DisplayName": "Hotel in Poplar, East London",
+    "City": "London",
+    "Province": null,
+    "PostalCode": null,
+    "CountryCode": "GB",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-06-20",
+    "CheckOutDate": "2026-06-21",
+    "Source": "manual",
+    "Notes": "Hotel booked outside email; confirmed by Nicholas (name not on file). Uber from Bow Road to Aberfeldy Village, Poplar, 15:44 to 15:51 on Jun 20. Left Jun 21 by car or taxi for Southampton (confirmed by Nicholas): photos there from 13:18, then an Uber to the cruise terminal at 14:00."
    },
    {
     "SegmentType": "Cruise",
@@ -8237,7 +8267,8 @@
     "CheckInDate": "2026-06-26",
     "CheckOutDate": "2026-06-27",
     "BookedVia": "Capital One Travel",
-    "Source": "email"
+    "Source": "email",
+    "Notes": "Came by car or taxi from the Southampton cruise terminal on Jun 26 after Liberty of the Seas docked at 05:30 (confirmed by Nicholas); at the hotel by 13:07. Uber to Gatwick Jun 27 at 06:48."
    },
    {
     "SegmentType": "Flight",
@@ -9849,6 +9880,7 @@
      "Province": "Matabeleland North",
      "CountryCode": "ZW",
      "Code": "VFA",
+     "Gate": "3",
      "Time": "2026-11-24T14:20:00+02:00"
     },
     "Arrival": {
