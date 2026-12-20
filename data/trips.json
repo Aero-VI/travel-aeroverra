@@ -9977,5 +9977,75 @@
     "Notes": "Nonstop 1h37m. Carry-on + 1 checked bag (Nicer bundle)."
    }
   ]
+ },
+ {
+  "TripId": "miami-dec-2026",
+  "TripName": "Miami (Dec 2026)",
+  "IsActiveTravel": true,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Notes": "Quick overnight trip to Miami, Dec 28-29.",
+  "Segments": [
+   {
+    "SegmentType": "Flight",
+    "BookingNumber": null,
+    "Airline": null,
+    "FlightNumber": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": "Myrtle Beach International Airport",
+     "City": "Myrtle Beach",
+     "Province": "SC",
+     "CountryCode": "US",
+     "Code": "MYR",
+     "Time": "2026-12-28T15:00:00-05:00"
+    },
+    "Arrival": {
+     "LocationName": "Miami International Airport",
+     "City": "Miami",
+     "Province": "FL",
+     "CountryCode": "US",
+     "Code": "MIA",
+     "Time": "2026-12-28T16:45:00-05:00"
+    },
+    "Notes": "Temporary entry: not booked yet, times approximate."
+   },
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": null,
+    "DisplayName": "Miami stay",
+    "City": "Miami",
+    "Province": "FL",
+    "CountryCode": "US",
+    "CheckInDate": "2026-12-28",
+    "CheckOutDate": "2026-12-29",
+    "Source": "inferred",
+    "Notes": "Temporary entry: hotel not booked yet."
+   },
+   {
+    "SegmentType": "Flight",
+    "BookingNumber": null,
+    "Airline": null,
+    "FlightNumber": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": "Miami International Airport",
+     "City": "Miami",
+     "Province": "FL",
+     "CountryCode": "US",
+     "Code": "MIA",
+     "Time": "2026-12-29T14:00:00-05:00"
+    },
+    "Arrival": {
+     "LocationName": "Myrtle Beach International Airport",
+     "City": "Myrtle Beach",
+     "Province": "SC",
+     "CountryCode": "US",
+     "Code": "MYR",
+     "Time": "2026-12-29T15:45:00-05:00"
+    },
+    "Notes": "Temporary entry: not booked yet, times approximate."
+   }
+  ]
  }
 ]
