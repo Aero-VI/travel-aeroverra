@@ -9175,17 +9175,15 @@
     "Source": "email",
     "BookedVia": "Super.com",
     "RoomType": "Room, 1 King Bed",
-    "Notes": "One night by JFK between AA 67 from Barcelona and the 06:30 AA 4671 to Washington."
+    "Notes": "One night by JFK between AA 67 from Barcelona and the 06:30 AA 2643 to Charlotte."
    },
    {
     "SegmentType": "Flight",
     "BookingNumber": "KDZBBX",
     "Airline": "American Airlines",
-    "FlightNumber": "AA 4671",
-    "OperatedBy": "Republic Airways as American Eagle",
-    "Source": "email",
-    "Class": "Economy",
-    "Seat": "18D",
+    "FlightNumber": "AA 2643",
+    "Source": "manual",
+    "Class": "Economy (K)",
     "Departure": {
      "LocationName": "John F. Kennedy International Airport",
      "City": "New York",
@@ -9195,29 +9193,29 @@
      "Time": "2026-09-05T06:30:00-04:00"
     },
     "Arrival": {
-     "LocationName": "Ronald Reagan Washington National Airport",
-     "City": "Washington",
-     "Province": "DC",
+     "LocationName": "Charlotte Douglas International Airport",
+     "City": "Charlotte",
+     "Province": "NC",
      "CountryCode": "US",
-     "Code": "DCA",
-     "Time": "2026-09-05T07:59:00-04:00"
-    }
+     "Code": "CLT",
+     "Time": "2026-09-05T08:19:00-04:00"
+    },
+    "Notes": "Rebooked: AA 5194 Washington to Myrtle Beach was cancelled for weather the night before, so the trip moved off AA 4671 JFK-DCA onto JFK-Charlotte-Myrtle Beach. Flights and fare class from AAdvantage activity; times are the published schedule."
    },
    {
     "SegmentType": "Flight",
     "BookingNumber": "KDZBBX",
     "Airline": "American Airlines",
-    "FlightNumber": "AA 5194",
-    "OperatedBy": "PSA Airlines as American Eagle",
-    "Source": "email",
-    "Class": "Economy",
+    "FlightNumber": "AA 5315",
+    "Source": "manual",
+    "Class": "Business (J)",
     "Departure": {
-     "LocationName": "Ronald Reagan Washington National Airport",
-     "City": "Washington",
-     "Province": "DC",
+     "LocationName": "Charlotte Douglas International Airport",
+     "City": "Charlotte",
+     "Province": "NC",
      "CountryCode": "US",
-     "Code": "DCA",
-     "Time": "2026-09-05T08:30:00-04:00"
+     "Code": "CLT",
+     "Time": "2026-09-05T11:20:00-04:00"
     },
     "Arrival": {
      "LocationName": "Myrtle Beach International Airport",
@@ -9225,8 +9223,9 @@
      "Province": "SC",
      "CountryCode": "US",
      "Code": "MYR",
-     "Time": "2026-09-05T10:14:00-04:00"
-    }
+     "Time": "2026-09-05T12:29:00-04:00"
+    },
+    "Notes": "Rebooked leg, front cabin (fare class J) per AAdvantage activity. Centurion Lounge at CLT during the layover. Landed about 12:18 PM."
    }
   ]
  },
