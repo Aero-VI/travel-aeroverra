@@ -6637,6 +6637,7 @@
     "SegmentType": "Flight",
     "BookingNumber": "FMM2WV",
     "Airline": "Qantas",
+    "FlightNumber": "QF 539",
     "Source": "email",
     "Departure": {
      "LocationName": "Brisbane Airport",
@@ -6701,6 +6702,7 @@
     "SegmentType": "Flight",
     "BookingNumber": "OLQYFI",
     "Airline": "Virgin Australia",
+    "FlightNumber": "VA 999",
     "Source": "email",
     "Departure": {
      "LocationName": "Sydney Airport",
@@ -6842,6 +6844,7 @@
     "SegmentType": "Flight",
     "BookingNumber": "S136R3",
     "Airline": "ZIPAIR",
+    "FlightNumber": "ZG 54",
     "Departure": {
      "LocationName": "Singapore Changi Airport",
      "City": "Singapore",
@@ -6954,6 +6957,7 @@
     "SegmentType": "Flight",
     "BookingNumber": "452561669",
     "Airline": "Air Do",
+    "FlightNumber": "HD 19",
     "Departure": {
      "LocationName": "Tokyo Haneda Airport",
      "City": "Tokyo",
@@ -7032,6 +7036,7 @@
     "SegmentType": "Flight",
     "BookingNumber": "452561669",
     "Airline": "Air Do",
+    "FlightNumber": "HD 24",
     "Departure": {
      "LocationName": "New Chitose Airport",
      "City": "Sapporo",
@@ -8056,6 +8061,29 @@
   "Notes": "Outbound MYR→CLT→SEA on American (conf YYCBKK, ticket 0012376816603, $610.41 incl. $89.47 taxes/fees, Visa ...5566, issued 13SEP26) plus $74.00 in bag/seat extras. Return flown on Delta (conf GC4KMP, ticket 0062466477414, $367.20, AMEX ...1008, issued 23SEP26) a day earlier than planned, SEA→ATL→MYR on 26 Sep. The original American return (AA 1833 SEA 07:15 → CLT 15:25, AA 2943 CLT 16:19 → MYR 17:25 on 27 Sep) went unused. No Seattle hotel booking found in email for the 16 Sep pre-cruise night."
  },
  {
+  "TripId": "home-myr-late-sep-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-09-26",
+    "CheckOutDate": "2026-10-01",
+    "Source": "inferred"
+   }
+  ]
+ },
+ {
   "TripId": "transatlantic-journeys-2026",
   "TripName": "Carnival Freedom Transatlantic",
   "IsActiveTravel": true,
@@ -8165,6 +8193,29 @@
    }
   ],
   "Notes": " Flew home Oct 30 from Melbourne FL (MLB) after disembarking Port Canaveral: Delta GQWBEA, MLB-ATL-MYR."
+ },
+ {
+  "TripId": "home-myr-oct-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-10-30",
+    "CheckOutDate": "2026-10-31",
+    "Source": "inferred"
+   }
+  ]
  },
  {
   "TripId": "malta-june-2026",
@@ -8458,6 +8509,23 @@
     "CheckOutDate": "2026-07-18",
     "Source": "manual",
     "Notes": "Extended directly with the hotel; confirmed by Nicholas (no booking email). Uber to Gżira Jul 18 12:32."
+   },
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "B_56689077",
+    "DisplayName": "Grands Suites Hotel Residences & SPA",
+    "City": "Gzira",
+    "Province": null,
+    "PostalCode": null,
+    "CountryCode": "MT",
+    "Address1": "Triq Ir-Rebha",
+    "Address2": null,
+    "CheckInDate": "2026-07-18",
+    "CheckOutDate": "2026-07-19",
+    "Source": "email",
+    "BookedVia": "Super.com",
+    "RoomType": "Studio suite",
+    "Notes": "Last night in Malta before the Air Serbia flights to Budapest via Belgrade."
    }
   ]
  },
@@ -8860,10 +8928,33 @@
   ]
  },
  {
+  "TripId": "home-myr-aug-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-08-03",
+    "CheckOutDate": "2026-08-17",
+    "Source": "inferred"
+   }
+  ]
+ },
+ {
   "TripId": "freedom-transatlantic-2026",
   "TripName": "Carnival Freedom: 14-Day Transatlantic",
   "IsActiveTravel": true,
-  "HomeAtStart": "Concord, NH",
+  "HomeAtStart": "Myrtle Beach, SC",
   "HomeAtEnd": "Myrtle Beach, SC",
   "Segments": [
    {
@@ -9011,6 +9102,23 @@
     "Notes": "Award ticket via Qatar Privilege Club (Avios transferred from AMEX MR points). Nicholas's second international business class flight."
    },
    {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "B_59467393",
+    "DisplayName": "Courtyard by Marriott New York JFK Airport",
+    "City": "New York",
+    "Province": "NY",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": "145-11 N Conduit Ave",
+    "Address2": null,
+    "CheckInDate": "2026-09-04",
+    "CheckOutDate": "2026-09-05",
+    "Source": "email",
+    "BookedVia": "Super.com",
+    "RoomType": "Room, 1 King Bed",
+    "Notes": "One night by JFK between AA 67 from Barcelona and the 06:30 AA 4671 to Washington."
+   },
+   {
     "SegmentType": "Flight",
     "BookingNumber": "KDZBBX",
     "Airline": "American Airlines",
@@ -9060,6 +9168,29 @@
      "Code": "MYR",
      "Time": "2026-09-05T10:14:00-04:00"
     }
+   }
+  ]
+ },
+ {
+  "TripId": "home-myr-sep-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-09-05",
+    "CheckOutDate": "2026-09-16",
+    "Source": "inferred"
    }
   ]
  },
@@ -9747,12 +9878,35 @@
   ]
  },
  {
+  "TripId": "home-myr-nov-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-11-25",
+    "CheckOutDate": "2026-12-02",
+    "Source": "inferred"
+   }
+  ]
+ },
+ {
   "TripId": "florida-dec-2026",
   "TripName": "Florida & Austin (Dec 2026)",
   "IsActiveTravel": true,
   "HomeAtStart": "Myrtle Beach, SC",
   "HomeAtEnd": "Myrtle Beach, SC",
-  "Notes": "Short Florida trip for Sumter County Tax Collector appointments at the Wildwood office (Dec 3). Hertz rental at Orlando MCO: Chevrolet Trax (B4), confirmation L768EBCC490, pickup Dec 2 16:30, drop-off MCO Dec 4 11:00, est. $156.51 ($124.58 prepaid on Amex ...1008). Then on to Austin Dec 4-6 on Delta (HA5G5R, one ticket MCO-AUS and AUS-ATL-MYR), two nights at The Westin Austin at The Domain (Marriott 99168118), Enterprise Hyundai Kona at AUS Dec 4 15:30 to Dec 6 16:00 (81007916COUNT).",
+  "Notes": "Short Florida trip for Sumter County Tax Collector appointments at the Wildwood office (Dec 3). Hertz rental at Orlando MCO: Chevrolet Trax (B4), confirmation L768EBCC490, pickup Dec 2 16:30, drop-off MCO Dec 4 11:00, est. $156.51 ($124.58 prepaid on Amex ...1008). Then on to Austin Dec 4-6 on Delta (HA5G5R, one ticket MCO-AUS and AUS-ATL-MYR), two nights at The Westin Austin at The Domain (Marriott 99168118), Enterprise Hyundai Kona at AUS Dec 4 15:30 to Dec 6 16:00 (81007916COUNT). Weather delayed the Dec 6 flights home overnight: one unplanned night at the Hilton Austin Airport, then home Dec 7 via Atlanta (DL 2899 / DL 3182).",
   "Segments": [
    {
     "SegmentType": "Flight",
@@ -9843,20 +9997,37 @@
     "Notes": "Check-in 15:00, check-out 12:00. Drove up from AUS in the Enterprise rental."
    },
    {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "6097735934",
+    "DisplayName": "Hilton Austin Airport",
+    "City": "Austin",
+    "Province": "TX",
+    "PostalCode": "78719",
+    "CountryCode": "US",
+    "Address1": "9515 Hotel Drive",
+    "Address2": null,
+    "CheckInDate": "2026-12-06",
+    "CheckOutDate": "2026-12-07",
+    "Source": "email",
+    "BookedVia": "Booking.com",
+    "RoomType": "Premier King Room",
+    "Notes": "Unplanned night. The Dec 6 flights home (DL 1397 / DL 3074 via Atlanta) were delayed overnight by weather, so Delta rebooked the trip home to Dec 7."
+   },
+   {
     "SegmentType": "Flight",
     "BookingNumber": "HA5G5R",
     "Airline": "Delta Air Lines",
-    "FlightNumber": "DL 1397",
+    "FlightNumber": "DL 2899",
     "Source": "email",
     "Class": "Main Classic",
-    "Seat": "20D",
+    "Seat": null,
     "Departure": {
      "LocationName": "Austin-Bergstrom International Airport",
      "City": "Austin",
      "Province": "TX",
      "CountryCode": "US",
      "Code": "AUS",
-     "Time": "2026-12-06T17:00:00-06:00"
+     "Time": "2026-12-07T08:20:00-06:00"
     },
     "Arrival": {
      "LocationName": "Hartsfield-Jackson Atlanta International Airport",
@@ -9864,25 +10035,25 @@
      "Province": "GA",
      "CountryCode": "US",
      "Code": "ATL",
-     "Time": "2026-12-06T20:17:00-05:00"
+     "Time": "2026-12-07T11:26:00-05:00"
     },
-    "Notes": "Ticket 006-7517797597. Carry-on only."
+    "Notes": "Rebooked by Delta after the Dec 6 weather delay. Arrival time is the published schedule. Carry-on only."
    },
    {
     "SegmentType": "Flight",
     "BookingNumber": "HA5G5R",
     "Airline": "Delta Air Lines",
-    "FlightNumber": "DL 3074",
+    "FlightNumber": "DL 3182",
     "Source": "email",
     "Class": "Main Classic",
-    "Seat": "25B",
+    "Seat": null,
     "Departure": {
      "LocationName": "Hartsfield-Jackson Atlanta International Airport",
      "City": "Atlanta",
      "Province": "GA",
      "CountryCode": "US",
      "Code": "ATL",
-     "Time": "2026-12-06T21:35:00-05:00"
+     "Time": "2026-12-07T14:20:00-05:00"
     },
     "Arrival": {
      "LocationName": "Myrtle Beach International Airport",
@@ -9890,9 +10061,32 @@
      "Province": "SC",
      "CountryCode": "US",
      "Code": "MYR",
-     "Time": "2026-12-06T22:47:00-05:00"
+     "Time": "2026-12-07T15:16:00-05:00"
     },
-    "Notes": "Ticket 006-7517797597. Carry-on only."
+    "Notes": "Rebooked by Delta. Scheduled out of Atlanta at 12:24, left about two hours late. Carry-on only."
+   }
+  ]
+ },
+ {
+  "TripId": "home-myr-early-dec-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-12-07",
+    "CheckOutDate": "2026-12-10",
+    "Source": "inferred"
    }
   ]
  },
@@ -9964,7 +10158,7 @@
      "Province": "NJ",
      "CountryCode": "US",
      "Code": "ACY",
-     "Time": "2026-12-13T17:53:00-05:00"
+     "Time": "2026-12-13T18:18:00-05:00"
     },
     "Arrival": {
      "LocationName": "Myrtle Beach International Airport",
@@ -9972,9 +10166,32 @@
      "Province": "SC",
      "CountryCode": "US",
      "Code": "MYR",
-     "Time": "2026-12-13T19:30:00-05:00"
+     "Time": "2026-12-13T19:55:00-05:00"
     },
-    "Notes": "Nonstop 1h37m. Carry-on + 1 checked bag (Nicer bundle)."
+    "Notes": "Nonstop 1h37m. Carry-on + 1 checked bag (Nicer bundle). Breeze moved it 25 minutes later (schedule change email)."
+   }
+  ]
+ },
+ {
+  "TripId": "home-myr-mid-dec-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-12-13",
+    "CheckOutDate": "2026-12-28",
+    "Source": "inferred"
    }
   ]
  },
@@ -10045,6 +10262,29 @@
      "Time": "2026-12-29T15:45:00-05:00"
     },
     "Notes": "Temporary entry: not booked yet, times approximate."
+   }
+  ]
+ },
+ {
+  "TripId": "home-myr-new-year-2026",
+  "TripName": "Home in Myrtle Beach",
+  "IsActiveTravel": false,
+  "HomeAtStart": "Myrtle Beach, SC",
+  "HomeAtEnd": "Myrtle Beach, SC",
+  "Segments": [
+   {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "HOME",
+    "DisplayName": "Home Residence",
+    "City": "Myrtle Beach",
+    "Province": "SC",
+    "PostalCode": null,
+    "CountryCode": "US",
+    "Address1": null,
+    "Address2": null,
+    "CheckInDate": "2026-12-29",
+    "CheckOutDate": "2027-01-01",
+    "Source": "inferred"
    }
   ]
  }

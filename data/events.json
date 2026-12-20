@@ -27,7 +27,7 @@
   },
   {
     "EventId": "EVT-IDL-01",
-    "TripId": "panorama-transpacific-2024",
+    "TripId": "japan-transpacific-relocation-2024",
     "EventType": "Milestone",
     "Title": "Crossing the International Date Line",
     "City": "Pacific Ocean",
@@ -40,7 +40,7 @@
   },
   {
     "EventId": "EVT-AZO-01",
-    "TripId": "valor-transatlantic-2025",
+    "TripId": "europe-asia-mega-2025",
     "EventType": "Milestone",
     "Title": "First Transatlantic Crossing Completion",
     "City": "Ponta Delgada",
@@ -53,7 +53,7 @@
   },
   {
     "EventId": "EVT-ICE-01",
-    "TripId": "europe-summer-2025",
+    "TripId": "europe-asia-mega-2025",
     "EventType": "Excursion",
     "Title": "Reykjavik Full Day Port Call",
     "City": "Reykjavik",
@@ -66,7 +66,7 @@
   },
   {
     "EventId": "EVT-EPH-01",
-    "TripId": "mardi-gras-europe-marathon-2025",
+    "TripId": "mardi-gras-marathon-2025",
     "EventType": "Excursion",
     "Title": "Kusadasi / Ephesus Port Call",
     "City": "Kusadasi",
@@ -79,7 +79,7 @@
   },
   {
     "EventId": "EVT-ATH-01",
-    "TripId": "mardi-gras-europe-marathon-2025",
+    "TripId": "mardi-gras-marathon-2025",
     "EventType": "Excursion",
     "Title": "Piraeus / Athens Port Call",
     "City": "Athens",
@@ -92,7 +92,7 @@
   },
   {
     "EventId": "EVT-GBR-01",
-    "TripId": "australia-se-asia-2026",
+    "TripId": "australia-japan-2026",
     "EventType": "Excursion",
     "Title": "Great Barrier Reef - Willis Island Scenic Cruising",
     "City": "Willis Island",
@@ -105,7 +105,7 @@
   },
   {
     "EventId": "EVT-BALI-01",
-    "TripId": "australia-se-asia-2026",
+    "TripId": "australia-japan-2026",
     "EventType": "Excursion",
     "Title": "Bali (Benoa/Denpasar) Port Call",
     "City": "Bali",
@@ -118,7 +118,7 @@
   },
   {
     "EventId": "EVT-EQ-01",
-    "TripId": "australia-se-asia-2026",
+    "TripId": "australia-japan-2026",
     "EventType": "Milestone",
     "Title": "Crossing the Equator",
     "City": "At Sea",
@@ -131,7 +131,7 @@
   },
   {
     "EventId": "EVT-SAP-01",
-    "TripId": "japan-extended-2026",
+    "TripId": "australia-japan-2026",
     "EventType": "Excursion",
     "Title": "Sapporo / Hokkaido Side Trip",
     "City": "Sapporo",
@@ -144,7 +144,7 @@
   },
   {
     "EventId": "EVT-KYO-01",
-    "TripId": "japan-extended-2026",
+    "TripId": "australia-japan-2026",
     "EventType": "Excursion",
     "Title": "Kyoto Extended Stay",
     "City": "Kyoto",
@@ -469,7 +469,7 @@
   },
   {
     "EventId": "EVT-RUNEFEST-2026",
-    "TripId": "transatlantic-journeys-2026",
+    "TripId": "runefest-uk-oct-2026",
     "EventType": "Convention",
     "Title": "RuneFest 2026",
     "City": "Birmingham",
