@@ -44,8 +44,11 @@ function countryName(code) { return code ? (COUNTRIES[code] || code) : ''; }
 // ==================== HELPERS ====================
 function esc(s) { if (!s) return ''; const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 const segIcon = t => ({Cruise:'\u{1F6A2}',Flight:'\u2708\uFE0F',Train:'\u{1F686}',Bus:'\u{1F68C}',Accommodation:'\u{1F3E8}'}[t]||'\u{1F4CD}');
-const fmtDate = d => d ? new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
-const fmtShort = d => d ? new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '';
+// Dates in the data are local to where they happened (a check-in day, a flight's local time):
+// show that day, not the viewer's own. new Date('2026-08-03') is UTC midnight, a day early in the US.
+const dayOf = d => (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}/.test(d)) ? new Date(d.slice(0, 10) + 'T12:00:00') : new Date(d);
+const fmtDate = d => d ? dayOf(d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+const fmtShort = d => d ? dayOf(d).toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '';
 const daysBetween = (a,b) => Math.round((new Date(b)-new Date(a))/86400000);
 
 function isHomeTrip(trip) { return trip.TripName && trip.TripName.toLowerCase().startsWith('home in'); }
@@ -112,7 +115,7 @@ function getTripDateRange(trip) {
 }
 function getTripYear(trip) {
     const { start } = getTripDateRange(trip);
-    return start ? new Date(start).getFullYear() : 9999;
+    return start ? dayOf(start).getFullYear() : 9999;
 }
 function getTripEvents(tripId) { return eventsData.filter(e => e.TripId === tripId); }
 

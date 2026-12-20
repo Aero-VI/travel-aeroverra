@@ -2,6 +2,9 @@
 // Seamless globe-to-flat transition, vector tiles, no antimeridian issues
 // Dark hacker aesthetic with glowing routes
 
+// The day a time or date in the data falls on where it happened, not in the viewer's time zone
+function localDay(d) { return (typeof d === 'string' && /^\d{4}-\d{2}-\d{2}/.test(d)) ? new Date(d.slice(0, 10) + 'T12:00:00') : new Date(d); }
+
 let map = null;
 let mapPopup = null;
 let mapSourcesAdded = false;
@@ -287,7 +290,7 @@ function buildMapData(trips, events, filterShip, filterType) {
         if (from && to) {
           var arc = createGeoArc(from, to);
           var airline = seg.Airline || 'Flight';
-          var dateStr = dep.Time ? new Date(dep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+          var dateStr = dep.Time ? localDay(dep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
           flightFeatures.push({
             type: 'Feature',
             geometry: { type: 'LineString', coordinates: arc },
@@ -311,8 +314,8 @@ function buildMapData(trips, events, filterShip, filterType) {
         var depPort = seg.DeparturePort || {};
         var arrPort = seg.ArrivalPort || {};
         var shipLabel = ((seg.CruiseLine||'') + ' ' + (seg.Ship||'')).trim();
-        var cDateStart = depPort.Time ? new Date(depPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
-        var cDateEnd = arrPort.Time ? new Date(arrPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+        var cDateStart = depPort.Time ? localDay(depPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+        var cDateEnd = arrPort.Time ? localDay(arrPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
         var cDateRange = cDateStart + (cDateEnd ? ' - ' + cDateEnd : '');
 
         var depCoord = geocode('Cruise', depPort.PortName||'', depPort.City||'', '');
@@ -325,7 +328,7 @@ function buildMapData(trips, events, filterShip, filterType) {
 
         (seg.PortsOfCall || []).forEach(function(p) {
           var coord = geocode('Cruise', p.PortName||'', p.City||'', '');
-          var pd = p.Date ? new Date(p.Date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+          var pd = p.Date ? localDay(p.Date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
           if (coord) {
             ports.push({ coord: coord, name: p.PortName || p.City || '' });
             addMarker(coord, p.City || p.PortName || '', 'Cruise',
@@ -349,21 +352,21 @@ function buildMapData(trips, events, filterShip, filterType) {
             itinPorts.push({
               name: depPort.PortName || depPort.City || 'Departure',
               country: typeof countryName === 'function' ? countryName(depPort.CountryCode) : (depPort.CountryCode || ''),
-              date: depPort.Time ? new Date(depPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
+              date: depPort.Time ? localDay(depPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
             });
           }
           (seg.PortsOfCall || []).forEach(function(p) {
             itinPorts.push({
               name: p.PortName || p.City || '',
               country: typeof countryName === 'function' ? countryName(p.CountryCode) : (p.CountryCode || ''),
-              date: p.Date ? new Date(p.Date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
+              date: p.Date ? localDay(p.Date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
             });
           });
           if (arrCoord) {
             itinPorts.push({
               name: arrPort.PortName || arrPort.City || 'Arrival',
               country: typeof countryName === 'function' ? countryName(arrPort.CountryCode) : (arrPort.CountryCode || ''),
-              date: arrPort.Time ? new Date(arrPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
+              date: arrPort.Time ? localDay(arrPort.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : ''
             });
           }
           storeCruiseItinerary(seg.BookingNumber, shipLabel, itinPorts);
@@ -392,7 +395,7 @@ function buildMapData(trips, events, filterShip, filterType) {
         var tto = geocode('Train', tarr.LocationName||'', tarr.City||'', '');
         if (tfrom && tto) {
           var tArc = createGeoArc(tfrom, tto, 30);
-          var tDateStr = tdep.Time ? new Date(tdep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+          var tDateStr = tdep.Time ? localDay(tdep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
           trainFeatures.push({
             type: 'Feature',
             geometry: { type: 'LineString', coordinates: tArc },
@@ -420,7 +423,7 @@ function buildMapData(trips, events, filterShip, filterType) {
         var bto = geocode('Bus', barr.LocationName||'', barr.City||'', '');
         if (bfrom && bto) {
           var bArc = createGeoArc(bfrom, bto, 20);
-          var bDateStr = bdep.Time ? new Date(bdep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+          var bDateStr = bdep.Time ? localDay(bdep.Time).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
           busFeatures.push({
             type: 'Feature',
             geometry: { type: 'LineString', coordinates: bArc },
@@ -456,7 +459,7 @@ function buildMapData(trips, events, filterShip, filterType) {
   if (!filterType || filterType === 'all') {
     (events || []).forEach(function(ev) {
       var evCoord = geocode('', '', ev.City||'', '');
-      var evDate = ev.StartTime ? new Date(ev.StartTime).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
+      var evDate = ev.StartTime ? localDay(ev.StartTime).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '';
       if (evCoord) {
         addMarker(evCoord, ev.City||'', 'Event',
           '\uD83C\uDFAD ' + (ev.EventName || ev.Title || ''), ev.CountryCode, '', evDate);
