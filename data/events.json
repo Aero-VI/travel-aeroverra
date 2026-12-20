@@ -146,13 +146,13 @@
     "EventId": "EVT-KYO-01",
     "TripId": "australia-japan-2026",
     "EventType": "Excursion",
-    "Title": "Kyoto Extended Stay",
+    "Title": "Kyoto Overnight Trip",
     "City": "Kyoto",
     "CountryCode": "JP",
-    "StartTime": "2026-04-04T00:00:00+09:00",
-    "EndTime": "2026-04-05T00:00:00+09:00",
-    "IsFullDay": true,
-    "Notes": "Stayed at APA Hotel Kyoto-Gion. Peak cherry blossom season in early April.",
+    "StartTime": "2026-04-05T17:45:00+09:00",
+    "EndTime": "2026-04-06T10:45:00+09:00",
+    "IsFullDay": false,
+    "Notes": "Overnight side trip from Osaka (kept the Osaka room); stayed at APA Hotel Kyoto-Gion Excellent and was out taking photos from 5:40 AM. Peak cherry blossom season.",
     "Source": "email"
   },
   {
@@ -179,6 +179,32 @@
     "EndTime": "2026-06-13T17:00:00+02:00",
     "IsFullDay": true,
     "Notes": "Port call in Stockholm during Sapphire Princess Baltic cruise. Includes scenic sailing through Stockholm archipelago.",
+    "Source": "email"
+  },
+  {
+    "EventId": "EVT-HAM-01",
+    "TripId": "liberty-hamburg-bruges-2026",
+    "EventType": "Excursion",
+    "Title": "Hamburg Port Call",
+    "City": "Hamburg",
+    "CountryCode": "DE",
+    "StartTime": "2026-06-23T00:00:00+02:00",
+    "EndTime": "2026-06-24T00:00:00+02:00",
+    "IsFullDay": true,
+    "Notes": "Port call on Liberty of the Seas. Went ashore; Uber back to the HafenCity cruise terminal at 9:20 PM.",
+    "Source": "email"
+  },
+  {
+    "EventId": "EVT-BRU-01",
+    "TripId": "liberty-hamburg-bruges-2026",
+    "EventType": "Excursion",
+    "Title": "Bruges Day Trip (Zeebrugge Port Call)",
+    "City": "Bruges",
+    "CountryCode": "BE",
+    "StartTime": "2026-06-25T00:00:00+02:00",
+    "EndTime": "2026-06-26T00:00:00+02:00",
+    "IsFullDay": true,
+    "Notes": "Port call at Zeebrugge on Liberty of the Seas. Uber from the cruise quay into Bruges at 12:20 PM.",
     "Source": "email"
   },
   {
@@ -997,7 +1023,7 @@
     "StartTime": "2026-06-27T08:40:00+01:00",
     "EndTime": "2026-06-27T13:00:00+02:00",
     "IsFullDay": false,
-    "Notes": "British Airways BA2614 (operated by BA Euroflyer), London Gatwick to Malta. Economy Plus. Nonstop 3h 20m. Capital One Travel ref: H-Z-D14ZUGGOB.",
+    "Notes": "British Airways BA2614 (operated by BA Euroflyer), London Gatwick to Malta. Economy Plus. Nonstop 3h 20m. Capital One Travel ref: H-Z-D14ZUGGOB. Delayed by air traffic control and weather; landed mid-afternoon.",
     "Source": "email"
   },
   {

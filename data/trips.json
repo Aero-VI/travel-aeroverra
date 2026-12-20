@@ -6962,7 +6962,8 @@
     "Address2": null,
     "CheckInDate": "2026-03-05",
     "CheckOutDate": "2026-03-07",
-    "Source": "manual"
+    "Source": "manual",
+    "Notes": "Extended directly with the hotel; confirmed by Nicholas (no booking email)."
    },
    {
     "SegmentType": "Flight",
@@ -7238,9 +7239,55 @@
     }
    },
    {
+    "SegmentType": "Train",
+    "BookingNumber": null,
+    "Operator": "JR West (estimated)",
+    "TrainNumber": null,
+    "SeatClass": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": "Himeji Station",
+     "City": "Himeji",
+     "Province": "Hyogo",
+     "CountryCode": "JP",
+     "Time": "2026-04-04T10:30:00+09:00"
+    },
+    "Arrival": {
+     "LocationName": "Shin-Osaka Station",
+     "City": "Osaka",
+     "Province": null,
+     "CountryCode": "JP",
+     "Time": "2026-04-04T11:05:00+09:00"
+    },
+    "Notes": "No ticket in email; train and times estimated."
+   },
+   {
+    "SegmentType": "Train",
+    "BookingNumber": null,
+    "Operator": null,
+    "TrainNumber": null,
+    "SeatClass": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": null,
+     "City": "Osaka",
+     "Province": null,
+     "CountryCode": "JP",
+     "Time": "2026-04-05T17:00:00+09:00"
+    },
+    "Arrival": {
+     "LocationName": "Kyoto Station",
+     "City": "Kyoto",
+     "Province": null,
+     "CountryCode": "JP",
+     "Time": "2026-04-05T17:45:00+09:00"
+    },
+    "Notes": "No ticket in email; train and times estimated."
+   },
+   {
     "SegmentType": "Accommodation",
     "BookingNumber": "987746578",
-    "DisplayName": "APA Hotel Kyoto-Gion",
+    "DisplayName": "APA Hotel Kyoto-Gion Excellent",
     "City": "Kyoto",
     "Province": null,
     "PostalCode": null,
@@ -7249,7 +7296,31 @@
     "Address2": null,
     "CheckInDate": "2026-04-05",
     "CheckOutDate": "2026-04-06",
+    "BookedVia": "Agoda",
     "Source": "email"
+   },
+   {
+    "SegmentType": "Train",
+    "BookingNumber": null,
+    "Operator": null,
+    "TrainNumber": null,
+    "SeatClass": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": "Kyoto Station",
+     "City": "Kyoto",
+     "Province": null,
+     "CountryCode": "JP",
+     "Time": "2026-04-06T10:45:00+09:00"
+    },
+    "Arrival": {
+     "LocationName": null,
+     "City": "Osaka",
+     "Province": null,
+     "CountryCode": "JP",
+     "Time": "2026-04-06T11:30:00+09:00"
+    },
+    "Notes": "No ticket in email; train and times estimated."
    },
    {
     "SegmentType": "Train",
@@ -7366,6 +7437,7 @@
     "Address2": null,
     "CheckInDate": "2026-04-20",
     "CheckOutDate": "2026-04-21",
+    "BookedVia": "Agoda",
     "Source": "email"
    },
    {
@@ -7380,6 +7452,7 @@
     "Address2": null,
     "CheckInDate": "2026-04-21",
     "CheckOutDate": "2026-04-26",
+    "BookedVia": "Priceline",
     "Source": "email"
    },
    {
@@ -7416,6 +7489,7 @@
     "Address2": null,
     "CheckInDate": "2026-04-26",
     "CheckOutDate": "2026-05-01",
+    "BookedVia": "Agoda",
     "Source": "email",
     "Notes": "Booked from Apr 26 but arrived Apr 27: told the hotel his arrival was delayed; Tokyo DisneySea on Apr 26 (reservation A00565953568)."
    },
@@ -7475,6 +7549,7 @@
     "Address2": null,
     "CheckInDate": "2026-05-01",
     "CheckOutDate": "2026-05-03",
+    "BookedVia": "Agoda",
     "Source": "email"
    },
    {
@@ -8161,6 +8236,7 @@
     "Address2": null,
     "CheckInDate": "2026-06-26",
     "CheckOutDate": "2026-06-27",
+    "BookedVia": "Capital One Travel",
     "Source": "email"
    },
    {
@@ -8191,7 +8267,8 @@
     "TaxesAndFees": 64.5,
     "TotalFare": 264.5,
     "PaymentMethod": "Capital One Venture X Visa *3763",
-    "CapitalOneTravelRef": "H-Z-D14ZUGGOB"
+    "CapitalOneTravelRef": "H-Z-D14ZUGGOB",
+    "Notes": "Delayed by air traffic control and weather; landed mid-afternoon (Uber from the airport at 4:07 PM)."
    },
    {
     "SegmentType": "Accommodation",
@@ -8205,6 +8282,7 @@
     "Address2": null,
     "CheckInDate": "2026-06-27",
     "CheckOutDate": "2026-06-29",
+    "BookedVia": "Hotels.com",
     "Source": "email",
     "Price": 225.02,
     "PaymentMethod": "AmericanExpress *1008"
@@ -8221,6 +8299,7 @@
     "Address2": null,
     "CheckInDate": "2026-06-29",
     "CheckOutDate": "2026-07-04",
+    "BookedVia": "Super.com",
     "Source": "email",
     "PaymentMethod": "Visa *3763"
    },
