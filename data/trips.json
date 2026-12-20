@@ -6564,6 +6564,7 @@
     "Address2": null,
     "CheckInDate": "2026-01-16",
     "CheckOutDate": "2026-01-18",
+    "BookedVia": "Booking.com",
     "Source": "email"
    },
    {
@@ -6631,6 +6632,7 @@
     "Address2": null,
     "CheckInDate": "2026-01-25",
     "CheckOutDate": "2026-01-26",
+    "BookedVia": "Super.com",
     "Source": "email"
    },
    {
@@ -6668,6 +6670,7 @@
     "Address2": null,
     "CheckInDate": "2026-01-26",
     "CheckOutDate": "2026-01-28",
+    "BookedVia": "Hostelworld",
     "Source": "email"
    },
    {
@@ -6682,21 +6685,24 @@
     "Address2": null,
     "CheckInDate": "2026-01-28",
     "CheckOutDate": "2026-01-30",
+    "BookedVia": "Amex Travel",
     "Source": "email"
    },
    {
     "SegmentType": "Accommodation",
-    "BookingNumber": null,
-    "DisplayName": "Sofitel Sydney Darling Harbour (Extended)",
+    "BookingNumber": "3EE3L8",
+    "DisplayName": "Oaks Sydney Goldsbrough Suites",
     "City": "Sydney",
     "Province": "NSW",
-    "PostalCode": "2000",
+    "PostalCode": "2009",
     "CountryCode": "AU",
-    "Address1": "12 Darling Drive",
-    "Address2": null,
+    "Address1": "243 Pyrmont Street",
+    "Address2": "Pyrmont",
     "CheckInDate": "2026-01-30",
     "CheckOutDate": "2026-02-01",
-    "Source": "manual"
+    "Source": "email",
+    "BookedVia": "Vio.com",
+    "RoomType": "1 Bedroom City Skyline"
    },
    {
     "SegmentType": "Flight",
@@ -6718,7 +6724,7 @@
      "Province": "QLD",
      "CountryCode": "AU",
      "Code": "BNE",
-     "Time": "2026-02-01T22:30:00+10:00"
+     "Time": "2026-02-01T22:40:00+10:00"
     }
    },
    {
@@ -6733,6 +6739,7 @@
     "Address2": null,
     "CheckInDate": "2026-02-01",
     "CheckOutDate": "2026-02-03",
+    "BookedVia": "Super.com",
     "Source": "email",
     "Notes": "Drove up in a Europcar RAV4 Hybrid (Capital One booking H-1198819225, contract 6512240036, $122.08): picked up at Brisbane Airport Feb 1 22:00, returned there Feb 3 12:00, then Uber to the cruise terminal (12:16-12:34, A$35.88)."
    },
@@ -6801,6 +6808,7 @@
     "Address2": null,
     "CheckInDate": "2026-02-16",
     "CheckOutDate": "2026-02-18",
+    "BookedVia": "Bluepillow",
     "Source": "email"
    },
    {
@@ -6899,7 +6907,9 @@
     "Address2": null,
     "CheckInDate": "2026-02-22",
     "CheckOutDate": "2026-03-02",
-    "Source": "email"
+    "BookedVia": "Agoda",
+    "Source": "email",
+    "Notes": "Rented a Thrifty car at Honolulu airport (Capital One Travel) from the evening of Feb 26 to the morning of Mar 2."
    },
    {
     "SegmentType": "Flight",
@@ -6937,6 +6947,7 @@
     "Address2": null,
     "CheckInDate": "2026-03-03",
     "CheckOutDate": "2026-03-05",
+    "BookedVia": "Agoda",
     "Source": "email"
    },
    {
@@ -7009,6 +7020,7 @@
     "Address2": null,
     "CheckInDate": "2026-03-07",
     "CheckOutDate": "2026-03-10",
+    "BookedVia": "Amex Travel",
     "Source": "email"
    },
    {
@@ -7067,6 +7079,7 @@
     "Address2": null,
     "CheckInDate": "2026-03-10",
     "CheckOutDate": "2026-03-26",
+    "BookedVia": "Agoda",
     "Source": "email"
    },
    {
@@ -7081,6 +7094,7 @@
     "Address2": null,
     "CheckInDate": "2026-03-26",
     "CheckOutDate": "2026-03-30",
+    "BookedVia": "Priceline",
     "Source": "email"
    },
    {
@@ -7183,6 +7197,7 @@
     "Address2": null,
     "CheckInDate": "2026-03-30",
     "CheckOutDate": "2026-04-09",
+    "BookedVia": "Capital One Travel",
     "Source": "email"
    },
    {
@@ -7197,6 +7212,7 @@
     "Address2": null,
     "CheckInDate": "2026-04-03",
     "CheckOutDate": "2026-04-04",
+    "BookedVia": "Agoda",
     "Source": "email"
    },
    {
@@ -7848,8 +7864,8 @@
     "BookingNumber": "JP91J2",
     "CruiseLine": "Carnival",
     "Ship": "Carnival Miracle",
-    "RoomType": null,
-    "Stateroom": null,
+    "RoomType": "Interior",
+    "Stateroom": "7286",
     "DeparturePort": {
      "PortName": "Port of Seattle",
      "City": "Seattle",
@@ -8004,8 +8020,8 @@
     "BookingNumber": "QN82J3",
     "CruiseLine": "Carnival",
     "Ship": "Carnival Freedom",
-    "RoomType": null,
-    "Stateroom": null,
+    "RoomType": "Balcony",
+    "Stateroom": "8277",
     "DeparturePort": {
      "PortName": "Alicante",
      "City": "Alicante",
@@ -8315,19 +8331,19 @@
      "City": "Vienna",
      "Province": null,
      "CountryCode": "AT",
-     "Time": "2026-07-11T00:00:00+02:00"
+     "Time": "2026-07-11T13:25:00+02:00"
     },
     "Arrival": {
      "LocationName": "Salzburg Stadtbf (Hauptbahnhof)",
      "City": "Salzburg",
      "Province": null,
      "CountryCode": "AT",
-     "Time": "2026-07-11T00:00:00+02:00"
+     "Time": "2026-07-11T15:50:00+02:00"
     },
     "Route": "via Neulengbach/Tullnerfeld, St. Pölten, Pöchlarn, Wels, Attnang-Puchheim, Linz",
     "Price": "€143.40 + €13.04 VAT (10%)",
     "TotalPrice": "€156.44",
-    "Notes": "Train times not in email; Uber from Salzburg 16:01 to Hotel Himmelreich 16:17."
+    "Notes": "Train times not in email; Uber from Salzburg 16:01 to Hotel Himmelreich 16:17. Times estimated from that ride."
    },
    {
     "SegmentType": "Accommodation",
@@ -8344,6 +8360,29 @@
     "Source": "email",
     "Price": "€326.69",
     "BookedVia": "Booking.com"
+   },
+   {
+    "SegmentType": "Train",
+    "BookingNumber": null,
+    "Operator": "ÖBB (Austrian Federal Railways)",
+    "TrainNumber": null,
+    "SeatClass": null,
+    "Source": "inferred",
+    "Departure": {
+     "LocationName": "Salzburg Stadtbf (Hauptbahnhof)",
+     "City": "Salzburg",
+     "Province": null,
+     "CountryCode": "AT",
+     "Time": "2026-07-13T11:00:00+02:00"
+    },
+    "Arrival": {
+     "LocationName": "Wien Hauptbahnhof",
+     "City": "Vienna",
+     "Province": null,
+     "CountryCode": "AT",
+     "Time": "2026-07-13T13:30:00+02:00"
+    },
+    "Notes": "No ticket in email; train and times estimated. Uber to Salzburg station at 10:32, Ibis Wien Hauptbahnhof booked at 12:41 on the way."
    },
    {
     "SegmentType": "Accommodation",
@@ -8770,7 +8809,8 @@
     },
     "Note": "First international business class flight! Aeroplan redemption (free with points). Seat 11K.",
     "Price": "FREE (Aeroplan points)",
-    "Notes": "Night of Aug 2 in Quincy, MA (Uber from Logan to 225 Hancock St, Quincy, 20:36-20:57, $42.08); back to Logan by Uber at 06:18 on Aug 3."
+    "Notes": "Night of Aug 2 in Quincy, MA (Uber from Logan to 225 Hancock St, Quincy, 20:36-20:57, $42.08); back to Logan by Uber at 06:18 on Aug 3.",
+    "Seat": "11K"
    },
    {
     "SegmentType": "Accommodation",
@@ -8912,7 +8952,7 @@
     "CruiseLine": "Carnival",
     "Ship": "Carnival Freedom",
     "RoomType": null,
-    "Stateroom": null,
+    "Stateroom": "2315",
     "DeparturePort": {
      "PortName": "Port Canaveral",
      "City": "Cape Canaveral",
@@ -9166,6 +9206,23 @@
     "Notes": "Transatlantic leg, operated by KLM on the Delta codeshare."
    },
    {
+    "SegmentType": "Accommodation",
+    "BookingNumber": "466373",
+    "DisplayName": "YOTELAIR Amsterdam Schiphol",
+    "City": "Amsterdam",
+    "Province": "Noord-Holland",
+    "PostalCode": "1118 AS",
+    "CountryCode": "NL",
+    "Address1": "Schiphol Airport, Vertrekpassage 118",
+    "Address2": null,
+    "CheckInDate": "2026-10-02",
+    "CheckOutDate": "2026-10-02",
+    "Source": "email",
+    "BookedVia": "YOTEL",
+    "RoomType": "Standard Cabin",
+    "Notes": "Day room from 2 PM to 9 PM, airside at Schiphol, before KL 1051. No night slept here."
+   },
+   {
     "SegmentType": "Flight",
     "BookingNumber": "CCZUUW",
     "Airline": "KLM Royal Dutch Airlines",
@@ -9270,7 +9327,7 @@
   "IsActiveTravel": true,
   "HomeAtStart": null,
   "HomeAtEnd": null,
-  "Notes": "Flew out of the UK after RuneFest. easyJet BRS->ALC booked through Capital One Travel (itinerary H-Z-B1ULL45S6, easyJet ref KDJ58MX), US$207.21 total, $59.21 out of pocket after a $123 Venture X annual travel credit and $25 in other travel credits. Ryanair ALC<->IBZ weekend (ref G1J1TS, USD 101.73 on Amex ...1008) booked for 3 passengers: Nicholas, Maria Lozano Galvan, Sharon Chiu. NOTE: the IBZ->ALC return lands 18 Oct, one day AFTER the Carnival Freedom transatlantic (QN82J3) sails from Barcelona on 17 Oct; Carnival Guest Admin declined an Alicante/Malaga embarkation on 13 Oct 2026.",
+  "Notes": "Flew out of the UK after RuneFest. easyJet BRS->ALC booked through Capital One Travel (itinerary H-Z-B1ULL45S6, easyJet ref KDJ58MX), US$207.21 total, $59.21 out of pocket after a $123 Venture X annual travel credit and $25 in other travel credits. Ryanair ALC<->IBZ weekend (ref G1J1TS, USD 101.73 on Amex ...1008) booked for 3 passengers: Nicholas, Maria Lozano Galvan, Sharon Chiu. He joined the Carnival Freedom transatlantic (QN82J3) at Alicante on 18 Oct instead of Barcelona on 17 Oct, with Carnival's approval.",
   "Segments": [
    {
     "SegmentType": "Flight",
@@ -9336,7 +9393,7 @@
     "FlightNumber": "FR 6616",
     "Source": "email",
     "Class": "Economy",
-    "Seat": null,
+    "Seat": "8E",
     "Departure": {
      "LocationName": "Alicante-Elche Miguel Hernandez Airport",
      "City": "Alicante",
@@ -9362,7 +9419,7 @@
     "FlightNumber": "FR 6617",
     "Source": "email",
     "Class": "Economy",
-    "Seat": null,
+    "Seat": "8E",
     "Departure": {
      "LocationName": "Ibiza Airport",
      "City": "Ibiza",

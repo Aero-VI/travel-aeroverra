@@ -133,13 +133,13 @@
     "EventId": "EVT-SAP-01",
     "TripId": "australia-japan-2026",
     "EventType": "Excursion",
-    "Title": "Sapporo / Hokkaido Side Trip",
-    "City": "Sapporo",
+    "Title": "Niseko / Hokkaido Side Trip",
+    "City": "Niseko",
     "CountryCode": "JP",
     "StartTime": "2026-03-07T11:45:00+09:00",
     "EndTime": "2026-03-10T13:30:00+09:00",
     "IsFullDay": true,
-    "Notes": "3-night trip to Sapporo, Hokkaido via Air Do (HD19/HD24). Explored Hokkaido during late winter.",
+    "Notes": "3 nights at Hilton Niseko Village, with the airport bus from New Chitose both ways (Air Do HD 19 / HD 24).",
     "Source": "email"
   },
   {
@@ -435,8 +435,8 @@
     "Title": "Niseko United Skiing",
     "City": "Niseko",
     "CountryCode": "JP",
-    "StartTime": "2026-03-07T09:00:00+09:00",
-    "EndTime": "2026-03-10T16:00:00+09:00",
+    "StartTime": "2026-03-08T09:00:00+09:00",
+    "EndTime": "2026-03-09T16:00:00+09:00",
     "IsFullDay": true,
     "Notes": "Niseko United lift passes, Booking ID 2983944, Order Ref GEDQQFY7. Ikon Pass holder. Hilton Niseko Village stay.",
     "Source": "email"
@@ -799,10 +799,23 @@
     "Title": "Fortress Sydney (Gaming Lounge)",
     "City": "Sydney",
     "CountryCode": "AU",
-    "StartTime": "2026-01-27T14:00:00+11:00",
-    "EndTime": "2026-01-27T17:00:00+11:00",
+    "StartTime": "2026-01-27T19:40:00+11:00",
+    "EndTime": "2026-01-27T21:30:00+11:00",
     "IsFullDay": false,
-    "Notes": "Gaming lounge in Sydney. Also visited again on Feb 1. Orders via GoTab.",
+    "Notes": "Gaming lounge in Sydney, orders via GoTab. Went back on the evening of Jan 31 and on Feb 1 from about 11 AM.",
+    "Source": "email"
+  },
+  {
+    "EventId": "EVT-KAYAK-SYD-2026",
+    "TripId": "australia-japan-2026",
+    "EventType": "Excursion",
+    "Title": "Sunrise Kayak Tour, Sydney Harbour",
+    "City": "Sydney",
+    "CountryCode": "AU",
+    "StartTime": "2026-01-31T05:05:00+11:00",
+    "EndTime": "2026-01-31T08:00:00+11:00",
+    "IsFullDay": false,
+    "Notes": "Sydney Kayaking Tours, single kayak, from D'Albora Marina in Rushcutters Bay. End time estimated from the ride back.",
     "Source": "email"
   },
   {
@@ -955,10 +968,23 @@
     "Title": "Universal Studios Singapore + Express Pass",
     "City": "Singapore",
     "CountryCode": "SG",
-    "StartTime": "2026-02-16T10:00:00+08:00",
-    "EndTime": "2026-02-16T20:00:00+08:00",
+    "StartTime": "2026-02-16T10:30:00+08:00",
+    "EndTime": "2026-02-16T17:00:00+08:00",
     "IsFullDay": true,
     "Notes": "1x Adult Admission + Universal Express Standard. Trip.com Booking #1658110200684586. Sentosa Island.",
+    "Source": "email"
+  },
+  {
+    "EventId": "EVT-GARDENS-BAY-2026",
+    "TripId": "australia-japan-2026",
+    "EventType": "Excursion",
+    "Title": "Gardens by the Bay at night (Supertree Grove)",
+    "City": "Singapore",
+    "CountryCode": "SG",
+    "StartTime": "2026-02-16T20:30:00+08:00",
+    "EndTime": "2026-02-17T00:50:00+08:00",
+    "IsFullDay": false,
+    "Notes": "Grab there and back from M Social.",
     "Source": "email"
   },
   {
@@ -981,8 +1007,8 @@
     "Title": "ÖBB Train: Vienna → Salzburg (1st Class)",
     "City": "Salzburg",
     "CountryCode": "AT",
-    "StartTime": "2026-07-11T00:00:00+02:00",
-    "EndTime": "2026-07-11T00:00:00+02:00",
+    "StartTime": "2026-07-11T13:25:00+02:00",
+    "EndTime": "2026-07-11T15:50:00+02:00",
     "IsFullDay": false,
     "Notes": "ÖBB 1. Klasse train from Wien to Salzburg Stadtbf via St. Pölten, Wels, Linz. Order #4731591852223457. Standard ticket, volle Flexibilität. €143.40 + €13.04 VAT. CO₂ savings: 55.9 kg.",
     "Source": "ticket"
@@ -999,6 +1025,19 @@
     "IsFullDay": true,
     "Notes": "Von Trapp family descendant homecoming. Visited: Residenzplatz fountain (I Have Confidence scene), Salzburg Cathedral, Kapitelplatz/Sphaera, Nonnberg Abbey gate (Maria's convent). Staying at Hotel Himmelreich. Tomorrow: Mirabell Gardens (Do-Re-Mi), Fortress Hohensalzburg, Villa Trapp (Traunstrasse 34), Schloss Leopoldskron, Hellbrunn Gazebo.",
     "Source": "manual"
+  },
+  {
+    "EventId": "EVT-F1-HUNGARY-2026",
+    "TripId": "budapest-july-2026",
+    "EventType": "Excursion",
+    "Title": "Formula 1 Hungarian Grand Prix 2026",
+    "City": "Budapest",
+    "CountryCode": "HU",
+    "StartTime": "2026-07-26T13:00:00+02:00",
+    "EndTime": "2026-07-26T17:00:00+02:00",
+    "IsFullDay": false,
+    "Notes": "Race day at the Hungaroring in Mogyoród, Sunday pass (Chicane 1) bought on StubHub. Taxi to the circuit.",
+    "Source": "email"
   },
   {
     "EventId": "EVT-ENGELBERG-2026",
